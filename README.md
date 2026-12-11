@@ -60,6 +60,6 @@ The expected output is a parse tree showing how the input is organized according
 
 The demonstration video explains the grammar and demonstrates the generation of a parse tree in ANTLR Lab using the provided test input.
 
-**Demo video:** [Access Via link]([url](https://drive.google.com/file/d/1jiOjizI-646ToVjb2ut4PtmnNkPazpOR/view?usp=sharing))
+**Demo video link:** [Link]([url](https://drive.google.com/file/d/1jiOjizI-646ToVjb2ut4PtmnNkPazpOR/view?usp=sharing))
 
 
